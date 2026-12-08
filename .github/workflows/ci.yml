@@ -45,7 +45,7 @@ jobs:
       - run: uv sync --all-extras --group dev
 
       - name: Run tests
-        run: uv run pytest tests/ --tb=short -q --no-cov
+        run: uv run pytest tests/ --tb=short -q
 
   # ─── Only on Pull Requests: ensure the version is not already released ──────
   version-check:
